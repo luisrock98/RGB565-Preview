@@ -1,0 +1,26 @@
+{
+  "name": "rgb565-preview",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Offline Figma plugin to preview and optimize RGB565 colors for smartwatch and embedded displays",
+  "main": "dist/code.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src scripts tests eslint.config.js",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs --test && node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@figma/eslint-plugin-figma-plugins": "^1.0.0",
+    "@figma/plugin-typings": "^1.117.0",
+    "esbuild": "^0.25.0",
+    "eslint": "^9.39.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.57.1"
+  },
+  "dependencies": {
+    "fast-png": "^8.0.0"
+  }
+}
